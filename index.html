@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- font awesome cdn -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* btn section css */
+        #btn-container{
+            max-width: 1550px;
+            margin: 50px auto;
+        }
+        .btn{
+            padding: 10px 25px;
+            background-color: beige;
+            border: 1px solid tomato;
+            border-radius: 5px;
+        }
+
+        .btn:hover{
+            background-color: tomato;
+            border: 1px solid beige;
+            transition: 0.3s;
+        }
+
+        /* album container css */
+        #card-container{
+            max-width: 1550px;
+            margin: 50px auto;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            
+        }
+        .card{
+            height: 100%;
+            padding: 20px;
+            border: 1px solid rgb(235, 230, 230);
+            box-shadow: 1px 1px 1px 1px rgb(107, 107, 107);
+            border-radius: 10px;
+            background-color: aliceblue;
+        }
+
+        .card h1{
+            color: brown;
+        }
+
+        .card p{
+            text-align: justify;
+        }
+
+        /* todo container css */
+        #todo-container{
+            max-width: 1550px;
+            margin: 50px auto;
+        }
+
+        .todo-card{
+            border: 1px solid crimson;
+            padding: 10px;
+            display: flex;
+            align-items: center;
+            gap: 30px;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    
+
+    <!-- btn and heading section -->
+     <section id="btn-container">
+    <!-- <button class="btn" onclick="loadData()">Data access</button>
+    <button class="btn" onclick="loadPost()">Load Post</button> -->
+    <button class="btn" onclick="loadAlbums()">Load Albums</button>
+    <button class="btn" onclick="loadData()">Todo List</button>
+
+
+
+    <h1>If you can see TodoList so you can click 'Todo List' btn</h1>
+    <h1>If you can see Albums so you can click 'Load Album' btn</h1>
+     </section>
+
+
+
+    <!-- album container -->
+    <div id="card-container">
+        
+    </div>
+
+    <!-- todo container -->
+    <div id="todo-container">
+        
+    </div>
+
+
+
+
+    <!-- <script src="./fetch.js"></script> -->
+    <script src="./albums.js"></script>
+    <script src="./todo.js"></script>
+</body>
+</html>
