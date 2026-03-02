@@ -72,6 +72,10 @@
             gap: 30px;
             margin-bottom: 10px;
         }
+        /* hidden  */
+        .hidden {
+            display: none !important;
+        }
     </style>
 </head>
 <body>
@@ -79,26 +83,25 @@
 
     <!-- btn and heading section -->
      <section id="btn-container">
-    <!-- <button class="btn" onclick="loadData()">Data access</button>
-    <button class="btn" onclick="loadPost()">Load Post</button> -->
-    <button class="btn" onclick="loadAlbums()">Load Albums</button>
-    <button class="btn" onclick="loadData()">Todo List</button>
+         <h1>List</h1>
+         <h3>If you can see List so can click 'a List' btn</h3>
+         
 
-
-
-    <h1>If you can see TodoList so you can click 'Todo List' btn</h1>
-    <h1>If you can see Albums so you can click 'Load Album' btn</h1>
+         <!-- <button class="btn" onclick="loadData()">Data access</button>
+         <button class="btn" onclick="loadPost()">Load Post</button> -->
+         <button id="album-btn" class="btn" onclick="loadAlbums('album-btn')">Load Albums</button>
+         <button id="todo-btn" class="btn" onclick="loadData('todo-btn')">Todo List</button>
      </section>
 
 
 
     <!-- album container -->
-    <div id="card-container">
+    <div id="card-container" class="hidden">
         
     </div>
 
     <!-- todo container -->
-    <div id="todo-container">
+    <div id="todo-container" class="hidden">
         
     </div>
 
@@ -106,7 +109,7 @@
 
 
     <!-- <script src="./fetch.js"></script> -->
-    <script src="./albums.js"></script>
+    <!-- <script src="./albums.js"></script> -->
     <script src="./todo.js"></script>
 </body>
 </html>
